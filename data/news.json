@@ -397,17 +397,6 @@
    "title": "Nike の Air Max 95 Big Bubble が12月4日に発売へ ── セブン-イレブンとの訴訟を経て再登場",
    "url": "https://hypebeast.com/jp/2026/11/nike-air-max-95-big-bubble-7-11-coloring-release-info"
   },
-  "https://hypebeast.com/jp/2026/11/nike-air-max-95-big-bubble-gore-tex-black-light-bone-release-info": {
-   "brands": [
-    "nike"
-   ],
-   "date": "2026-11-10",
-   "first_seen": "2026-11-10",
-   "id": "https://hypebeast.com/jp/2026/11/nike-air-max-95-big-bubble-gore-tex-black-light-bone-release-info",
-   "source": "Hypebeast",
-   "title": "Nike Air Max 95 Big Bubble GORE-TEX® に新色 “Black” と “Light Bone” が登場",
-   "url": "https://hypebeast.com/jp/2026/11/nike-air-max-95-big-bubble-gore-tex-black-light-bone-release-info"
-  },
   "https://hypebeast.com/jp/2026/11/nike-air-max-95-big-bubble-premium-black-dark-smoke-grey-release-info": {
    "brands": [
     "nike"
@@ -619,17 +608,6 @@
    "title": "Supreme x THE NORTH FACE による2026年秋コレクションが発表",
    "url": "https://hypebeast.com/jp/2026/11/supreme-the-north-face-fall-2026-bones-collection-release-info"
   },
-  "https://hypebeast.com/jp/2026/11/supreme-timberland-new-collabo-field-boot-release-info": {
-   "brands": [
-    "supreme"
-   ],
-   "date": "2026-11-10",
-   "first_seen": "2026-11-11",
-   "id": "https://hypebeast.com/jp/2026/11/supreme-timberland-new-collabo-field-boot-release-info",
-   "source": "Hypebeast",
-   "title": "Supreme がバンダナ柄を全面にまとった Timberland との最新コラボ Field Boot を発表",
-   "url": "https://hypebeast.com/jp/2026/11/supreme-timberland-new-collabo-field-boot-release-info"
-  },
   "https://hypebeast.com/jp/2026/11/the-whitaker-group-new-balance-smu-950-grey-croc-u9502kv-official-look-release-info": {
    "brands": [
     "newbalance"
@@ -743,6 +721,17 @@
    "title": "THE NORTH FACE Urban Exploration が meanswhile デザイナー 藤崎尚大と手掛ける2026年秋冬コレクションを発表",
    "url": "https://hypebeast.com/jp/2026/12/the-north-face-urban-exploration-meanswhile-2026-autumn-winter-collection-look-books"
   },
+  "https://hypebeast.com/jp/2026/12/y-3-stan-smith-sq-yohji-yamamoto-release-info": {
+   "brands": [
+    "y3"
+   ],
+   "date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "id": "https://hypebeast.com/jp/2026/12/y-3-stan-smith-sq-yohji-yamamoto-release-info",
+   "source": "Hypebeast",
+   "title": "Y-3 が STAN SMITH SQ を発売 ── 名作テニスシューズをドレスシューズの構造で再解釈",
+   "url": "https://hypebeast.com/jp/2026/12/y-3-stan-smith-sq-yohji-yamamoto-release-info"
+  },
   "https://www.fashionsnap.com/article/1bansan-commedesgarcons-bearbrick-2026/": {
    "brands": [
     "cdg"
@@ -753,17 +742,6 @@
    "source": "FASHIONSNAP",
    "title": "『今日の1番さん：コム デ ギャルソン × ベアブリック編』ギャルソン仲間2人組にインタビュー",
    "url": "https://www.fashionsnap.com/article/1bansan-commedesgarcons-bearbrick-2026/"
-  },
-  "https://www.fashionsnap.com/article/2026-11-10/adidas-originals-rick-owens/": {
-   "brands": [
-    "adidas"
-   ],
-   "date": "2026-11-10",
-   "first_seen": "2026-11-11",
-   "id": "https://www.fashionsnap.com/article/2026-11-10/adidas-originals-rick-owens/",
-   "source": "FASHIONSNAP",
-   "title": "アディダス オリジナルがリック・オウエンスとコラボ、15年春夏以来",
-   "url": "https://www.fashionsnap.com/article/2026-11-10/adidas-originals-rick-owens/"
   },
   "https://www.fashionsnap.com/article/2026-11-11/new-balance-samurai-japan-event/": {
    "brands": [
@@ -1119,6 +1097,17 @@
    "source": "FASHIONSNAP",
    "title": "ヨウジヤマモト プールオム × ネイバーフッド新作、パッチを施したMA-1など全6型を発売",
    "url": "https://www.fashionsnap.com/article/2026-12-02/yohji-neighbor-2026/"
+  },
+  "https://www.fashionsnap.com/article/2026-12-02/zara-kolor-photo/": {
+   "brands": [
+    "kolor"
+   ],
+   "date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "id": "https://www.fashionsnap.com/article/2026-12-02/zara-kolor-photo/",
+   "source": "FASHIONSNAP",
+   "title": "ZARA × kolorの実物画像を一挙公開 注目コレクション総まとめ",
+   "url": "https://www.fashionsnap.com/article/2026-12-02/zara-kolor-photo/"
   },
   "https://www.fashionsnap.com/article/fashion-technology-adidas-goldwin/": {
    "brands": [
@@ -1659,7 +1648,18 @@
    "source": "WWD JAPAN",
    "title": "「ヨウジヤマモト プール オム」と「ネイバーフッド」が5度目のコラボ MA-1など全6型",
    "url": "https://www.wwdjapan.com/articles/2565950"
+  },
+  "https://www.wwdjapan.com/articles/2566232": {
+   "brands": [
+    "adidas"
+   ],
+   "date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "id": "https://www.wwdjapan.com/articles/2566232",
+   "source": "WWD JAPAN",
+   "title": "「アディダス」が駅伝シーズンに向けた新作 “アディゼロ”の新モデル3型も",
+   "url": "https://www.wwdjapan.com/articles/2566232"
   }
  },
- "updated_at": "2026-12-02 15:56"
+ "updated_at": "2026-12-03 01:47"
 }
