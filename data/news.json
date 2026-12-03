@@ -732,17 +732,6 @@
    "title": "侍ジャパンのグッズ販売やクイズ企画も ニューバランスが東京ドームシティでイベント開催",
    "url": "https://www.fashionsnap.com/article/2026-11-11/new-balance-samurai-japan-event/"
   },
-  "https://www.fashionsnap.com/article/2026-11-11/supreme-timber-land-field-boot/": {
-   "brands": [
-    "supreme"
-   ],
-   "date": "2026-11-11",
-   "first_seen": "2026-11-12",
-   "id": "https://www.fashionsnap.com/article/2026-11-11/supreme-timber-land-field-boot/",
-   "source": "FASHIONSNAP",
-   "title": "シュプリームがティンバーランドとコラボ バンダナ柄のシューズを発売",
-   "url": "https://www.fashionsnap.com/article/2026-11-11/supreme-timber-land-field-boot/"
-  },
   "https://www.fashionsnap.com/article/2026-11-13/asics-2029-sales-target/": {
    "brands": [
     "asics"
@@ -1141,6 +1130,17 @@
    "source": "FASHIONSNAP",
    "title": "Suica新キャラクターが決定、ナイキがF1とパートナーシップ締結…【5分でわかる主要ニュース 11/15〜11/21】",
    "url": "https://www.fashionsnap.com/article/roundup-november-21/"
+  },
+  "https://www.fashionsnap.com/article/zara-kolor-horiuchi/": {
+   "brands": [
+    "kolor"
+   ],
+   "date": "2026-12-03",
+   "first_seen": "2026-12-04",
+   "id": "https://www.fashionsnap.com/article/zara-kolor-horiuchi/",
+   "source": "FASHIONSNAP",
+   "title": "歴史を編集した“ベストアルバム” kolor堀内太郎がZARAとの協業で拓いた新境地",
+   "url": "https://www.fashionsnap.com/article/zara-kolor-horiuchi/"
   },
   "https://www.houyhnhnm.jp/news/1188469/": {
    "brands": [
@@ -1661,5 +1661,5 @@
    "url": "https://www.wwdjapan.com/articles/2567457"
   }
  },
- "updated_at": "2026-12-03 20:32"
+ "updated_at": "2026-12-04 06:04"
 }
