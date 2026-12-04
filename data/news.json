@@ -320,17 +320,6 @@
    "title": "Nike ACG が新作トレイルシューズ2型を発表 ── 従来モデルから約21％軽量化したレーシングモデルも登場",
    "url": "https://hypebeast.com/jp/2026/11/nike-acg-kigerfly-acg-kiger-hike-acg-pickle-juice-info"
   },
-  "https://hypebeast.com/jp/2026/11/nike-air-force-1-2027-release-info": {
-   "brands": [
-    "nike"
-   ],
-   "date": "2026-11-11",
-   "first_seen": "2026-11-12",
-   "id": "https://hypebeast.com/jp/2026/11/nike-air-force-1-2027-release-info",
-   "source": "Hypebeast",
-   "title": "ドイツサッカー連盟と Nike の新章を象徴する Air Force 1 が2027年に登場",
-   "url": "https://hypebeast.com/jp/2026/11/nike-air-force-1-2027-release-info"
-  },
   "https://hypebeast.com/jp/2026/11/nike-air-force-1-low-wolf-grey-white-geyser-grey-ix0154-001-official-images": {
    "brands": [
     "nike"
@@ -643,6 +632,17 @@
    "title": "Y-3 とジェフ・ハミルトンがキミ・アントネッリの F1 初タイトルを祝う特注ジャケットを製作",
    "url": "https://hypebeast.com/jp/2026/11/y-3-x-jeff-hamilton-kimi-antonelli-championship-jacket-info"
   },
+  "https://hypebeast.com/jp/2026/12/arcteryx-arcteryx-snow-hub-niseko": {
+   "brands": [
+    "arcteryx"
+   ],
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "id": "https://hypebeast.com/jp/2026/12/arcteryx-arcteryx-snow-hub-niseko",
+   "source": "Hypebeast",
+   "title": "ARC'TERYX が北海道・ニセコで期間限定ポップアップ ARC'TERYX SNOW HUB NISEKO を開催",
+   "url": "https://hypebeast.com/jp/2026/12/arcteryx-arcteryx-snow-hub-niseko"
+  },
   "https://hypebeast.com/jp/2026/12/neighborhood-yohji-yamamoto-pour-homme-5th-collabo-release-info": {
    "brands": [
     "neighborhood",
@@ -720,17 +720,6 @@
    "source": "FASHIONSNAP",
    "title": "『今日の1番さん：NIKE GYAKUSOU5年ぶりの復活編』東京マラソンを控えた男性にインタビュー",
    "url": "https://www.fashionsnap.com/article/1bansan-nike-gyakusou/"
-  },
-  "https://www.fashionsnap.com/article/2026-11-11/new-balance-samurai-japan-event/": {
-   "brands": [
-    "newbalance"
-   ],
-   "date": "2026-11-11",
-   "first_seen": "2026-11-12",
-   "id": "https://www.fashionsnap.com/article/2026-11-11/new-balance-samurai-japan-event/",
-   "source": "FASHIONSNAP",
-   "title": "侍ジャパンのグッズ販売やクイズ企画も ニューバランスが東京ドームシティでイベント開催",
-   "url": "https://www.fashionsnap.com/article/2026-11-11/new-balance-samurai-japan-event/"
   },
   "https://www.fashionsnap.com/article/2026-11-13/asics-2029-sales-target/": {
    "brands": [
@@ -1108,6 +1097,17 @@
    "source": "FASHIONSNAP",
    "title": "ライラ パリスがコム デ ギャルソンの販売イベント開催 「黒の衝撃」のアイテムも",
    "url": "https://www.fashionsnap.com/article/2026-12-03/laila-paris-comme-des-garcons/"
+  },
+  "https://www.fashionsnap.com/article/2026-12-04/asics-atmos-joint-development/": {
+   "brands": [
+    "asics"
+   ],
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04",
+   "id": "https://www.fashionsnap.com/article/2026-12-04/asics-atmos-joint-development/",
+   "source": "FASHIONSNAP",
+   "title": "アトモスがアシックスと共同開発した新作シューズ「GEL-TOKYO」を発売",
+   "url": "https://www.fashionsnap.com/article/2026-12-04/asics-atmos-joint-development/"
   },
   "https://www.fashionsnap.com/article/fashion-technology-adidas-goldwin/": {
    "brands": [
@@ -1661,5 +1661,5 @@
    "url": "https://www.wwdjapan.com/articles/2567457"
   }
  },
- "updated_at": "2026-12-04 06:04"
+ "updated_at": "2026-12-04 19:42"
 }
