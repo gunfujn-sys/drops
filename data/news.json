@@ -1,16 +1,5 @@
 {
  "items": {
-  "https://hypebeast.com/jp/2026/11/adidas-rick-owens-springblade-new-collection-release-info": {
-   "brands": [
-    "adidas"
-   ],
-   "date": "2026-11-11",
-   "first_seen": "2026-11-10",
-   "id": "https://hypebeast.com/jp/2026/11/adidas-rick-owens-springblade-new-collection-release-info",
-   "source": "Hypebeast",
-   "title": "adidas Originals と Rick Owens が “Springblade” を再解釈した新作コレクションを発表",
-   "url": "https://hypebeast.com/jp/2026/11/adidas-rick-owens-springblade-new-collection-release-info"
-  },
   "https://hypebeast.com/jp/2026/11/arknets-converse-exclusive-allstar-release-info": {
    "brands": [
     "converse"
@@ -1098,6 +1087,17 @@
    "title": "アトモスがアシックスと共同開発した新作シューズ「GEL-TOKYO」を発売",
    "url": "https://www.fashionsnap.com/article/2026-12-04/asics-atmos-joint-development/"
   },
+  "https://www.fashionsnap.com/article/2026-12-05/salomon-takao-yamatobira/": {
+   "brands": [
+    "salomon"
+   ],
+   "date": "2026-12-05",
+   "first_seen": "2026-12-06",
+   "id": "https://www.fashionsnap.com/article/2026-12-05/salomon-takao-yamatobira/",
+   "source": "FASHIONSNAP",
+   "title": "サロモンが高尾に新業態 シューズやバックパックの無料レンタルから3Dマップ、ラウンジまで",
+   "url": "https://www.fashionsnap.com/article/2026-12-05/salomon-takao-yamatobira/"
+  },
   "https://www.fashionsnap.com/article/fashion-technology-adidas-goldwin/": {
    "brands": [
     "adidas"
@@ -1661,5 +1661,5 @@
    "url": "https://www.wwdjapan.com/articles/2567457"
   }
  },
- "updated_at": "2026-12-05 11:57"
+ "updated_at": "2026-12-06 03:02"
 }
