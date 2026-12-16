@@ -687,17 +687,6 @@
    "title": "ナイキがF1と長期的グローバルパートナーシップ締結 レースの公式パートナーに",
    "url": "https://www.fashionsnap.com/article/2026-11-20/nike-formula-1-partnership/"
   },
-  "https://www.fashionsnap.com/article/2026-11-20/thom-browne-asics-gray/": {
-   "brands": [
-    "asics"
-   ],
-   "date": "2026-11-20",
-   "first_seen": "2026-11-21",
-   "id": "https://www.fashionsnap.com/article/2026-11-20/thom-browne-asics-gray/",
-   "source": "FASHIONSNAP",
-   "title": "即完売のトム ブラウン × アシックス「ゲルカヤノ14」が再販",
-   "url": "https://www.fashionsnap.com/article/2026-11-20/thom-browne-asics-gray/"
-  },
   "https://www.fashionsnap.com/article/2026-11-24/black-scandal-yohji-yamamoto-suzume-uchida/": {
    "brands": [
     "yohji"
@@ -1075,17 +1064,6 @@
    "source": "FASHIONSNAP",
    "title": "歴史を編集した“ベストアルバム” kolor堀内太郎がZARAとの協業で拓いた新境地",
    "url": "https://www.fashionsnap.com/article/zara-kolor-horiuchi/"
-  },
-  "https://www.houyhnhnm.jp/news/1191130/": {
-   "brands": [
-    "newbalance"
-   ],
-   "date": "2026-11-20",
-   "first_seen": "2026-11-20",
-   "id": "https://www.houyhnhnm.jp/news/1191130/",
-   "source": "HOUYHNHNM",
-   "title": "ニューバランスの製品化されなかったロストプロト、現代に甦る。その名は「991v1 Made in Japan」。",
-   "url": "https://www.houyhnhnm.jp/news/1191130/"
   },
   "https://www.houyhnhnm.jp/news/1191421/": {
    "brands": [
@@ -1660,7 +1638,29 @@
    "source": "WWD JAPAN",
    "title": "「サロモン」高尾山麓に体験型拠点を開業する狙い 最新靴は山道で試し履き",
    "url": "https://www.wwdjapan.com/articles/2575630"
+  },
+  "https://www.wwdjapan.com/articles/2576198": {
+   "brands": [
+    "newbalance"
+   ],
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "id": "https://www.wwdjapan.com/articles/2576198",
+   "source": "WWD JAPAN",
+   "title": "「ニューバランス」×「バクラヴァ」 2000年代に着想を得た新モデル“2811”",
+   "url": "https://www.wwdjapan.com/articles/2576198"
+  },
+  "https://www.wwdjapan.com/articles/2577009": {
+   "brands": [
+    "newbalance"
+   ],
+   "date": "2026-12-16",
+   "first_seen": "2026-12-17",
+   "id": "https://www.wwdjapan.com/articles/2577009",
+   "source": "WWD JAPAN",
+   "title": "「東京デザインスタジオ ニューバランス」がNY発「フガジ」とコラボ 3ウエイに変形する“ニオビウム コンセプト ワン”を発売",
+   "url": "https://www.wwdjapan.com/articles/2577009"
   }
  },
- "updated_at": "2026-12-16 18:35"
+ "updated_at": "2026-12-17 04:31"
 }
