@@ -707,17 +707,6 @@
    "title": "『今日の1番さん：NIKE GYAKUSOU5年ぶりの復活編』東京マラソンを控えた男性にインタビュー",
    "url": "https://www.fashionsnap.com/article/1bansan-nike-gyakusou/"
   },
-  "https://www.fashionsnap.com/article/2026-11-24/black-scandal-yohji-yamamoto-suzume-uchida/": {
-   "brands": [
-    "yohji"
-   ],
-   "date": "2026-11-24",
-   "first_seen": "2026-11-25",
-   "id": "https://www.fashionsnap.com/article/2026-11-24/black-scandal-yohji-yamamoto-suzume-uchida/",
-   "source": "FASHIONSNAP",
-   "title": "ブラックスキャンダル ヨウジヤマモトが内田すずめとコラボ レザーブルゾンなど発売",
-   "url": "https://www.fashionsnap.com/article/2026-11-24/black-scandal-yohji-yamamoto-suzume-uchida/"
-  },
   "https://www.fashionsnap.com/article/2026-11-25/gyakusou/": {
    "brands": [
     "nike"
@@ -1492,6 +1481,17 @@
    "title": "【スナップ】過去最多の訪日客は何を買う？〜ベーシック編〜「モンベル」に「ギャルソン」、クリスマスのギフト需要",
    "url": "https://www.wwdjapan.com/articles/2570443"
   },
+  "https://www.wwdjapan.com/articles/2570528": {
+   "brands": [
+    "humanmade"
+   ],
+   "date": "2026-12-19",
+   "first_seen": "2026-12-20",
+   "id": "https://www.wwdjapan.com/articles/2570528",
+   "source": "WWD JAPAN",
+   "title": "【スナップ】過去最多の訪日客は何を買う？～ストリート編～「ベイプ」に「ヒューマンメイド」、“東京”デニム",
+   "url": "https://www.wwdjapan.com/articles/2570528"
+  },
   "https://www.wwdjapan.com/articles/2570623": {
    "brands": [
     "needles"
@@ -1659,5 +1659,5 @@
    "url": "https://www.wwdjapan.com/articles/2578028"
   }
  },
- "updated_at": "2026-12-19 09:21"
+ "updated_at": "2026-12-20 00:04"
 }
